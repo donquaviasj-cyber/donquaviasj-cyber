@@ -31,7 +31,7 @@
 ## Course Portfolio
 
 <details>
-<summary><strong>Course 1: Networking I</strong></summary>
+<summary><strong>Course 1: A+ Core I</strong></summary>
 
 *No labs added yet.*
 
