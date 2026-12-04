@@ -32,7 +32,7 @@
 
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
-| CompTIA A+ | CompTIA | [Verify](https://www.credly.com/badges/bce5d468-bc9b-4f2c-b16b-1e6865fa5093/public_url) | — |
+| CompTIA A+ | CompTIA | [Verify](https://www.credly.com/badges/bce5d468-bc9b-4f2c-b16b-1e6865fa5093/public_url) | <img src= A+.png width="100" style="border-radius:50%;border:4px solid #0969da"/> |
 
 ---
 
